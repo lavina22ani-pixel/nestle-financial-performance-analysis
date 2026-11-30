@@ -1,18 +1,18 @@
 
 **Nestlé India – Financial Performance Analysis**__
 
-**📌 Project Overview**
+** Project Overview**
 
 This project focuses on analysing the financial performance of Nestlé India using financial data from its annual reports. The objective is to identify key financial trends, evaluate profitability, and generate meaningful business insights through data analytics.
 
-**🛠️ Tools & Technologies
+** Tools & Technologies
 **
 - Microsoft Excel – Data preparation and analysis
 - SQL (MySQL) – Data querying and analysis
 - Power BI – Interactive dashboard development
 - Microsoft PowerPoint – Project presentation
 
-📊 **Key Analysis**
+ **Key Analysis**
 
 - Revenue and profitability analysis
 - Revenue and PAT growth analysis
@@ -21,7 +21,7 @@ This project focuses on analysing the financial performance of Nestlé India usi
 - Year-over-year performance comparison
 - Interactive financial dashboard
 **
-📈 Project Workflow**
+   Project Workflow**
 
 1. Collected financial data from Nestlé India's annual reports.
 2. Prepared and organised the financial dataset.
@@ -29,10 +29,8 @@ This project focuses on analysing the financial performance of Nestlé India usi
 4. Used Power BI to create an interactive financial dashboard.
 5. Identified key financial trends and performance indicators.
 
-**🎯 Objective**
+** Objective**
 
 To apply data analytics tools to real-world financial data and develop practical insights into a company's financial performance.
 
-👨‍💻 Author
 
-Lavina
