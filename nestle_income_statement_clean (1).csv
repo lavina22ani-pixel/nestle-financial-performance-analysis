@@ -1,0 +1,65 @@
+line_order,statement_type,line_item,line_type,source_ref,fiscal_year,amount,unit
+1,Income Statement,Sale of products,item,,2025,200775.0,INR million
+1,Income Statement,Sale of products,item,,2026,230714.6,INR million
+2,Income Statement,Other operating revenue,item,,2025,1240.6,INR million
+2,Income Statement,Other operating revenue,item,,2026,831.4,INR million
+3,Income Statement,Revenue from operations,subtotal,A(i),2025,202015.6,INR million
+3,Income Statement,Revenue from operations,subtotal,A(i),2026,231546.0,INR million
+4,Income Statement,Other income,item,A(ii),2025,629.9,INR million
+4,Income Statement,Other income,item,A(ii),2026,403.5,INR million
+5,Income Statement,Total income,subtotal,A,2025,202645.5,INR million
+5,Income Statement,Total income,subtotal,A,2026,231949.5,INR million
+6,Income Statement,Cost of materials consumed,item,B(i),2025,83901.5,INR million
+6,Income Statement,Cost of materials consumed,item,B(i),2026,98140.4,INR million
+7,Income Statement,Purchases of stock-in-trade,item,B(ii),2025,4993.1,INR million
+7,Income Statement,Purchases of stock-in-trade,item,B(ii),2026,6954.8,INR million
+8,Income Statement,"Changes in inventories of finished goods, WIP and stock-in-trade",item,B(iii),2025,-1396.6,INR million
+8,Income Statement,"Changes in inventories of finished goods, WIP and stock-in-trade",item,B(iii),2026,-1682.3,INR million
+9,Income Statement,Employee benefits expense,item,B(iv),2025,20275.4,INR million
+9,Income Statement,Employee benefits expense,item,B(iv),2026,21658.1,INR million
+10,Income Statement,Finance costs,item,B(v),2025,1360.0,INR million
+10,Income Statement,Finance costs,item,B(v),2026,1583.1,INR million
+11,Income Statement,Depreciation and amortisation expense,item,B(vi),2025,5399.2,INR million
+11,Income Statement,Depreciation and amortisation expense,item,B(vi),2026,6992.3,INR million
+12,Income Statement,Other expenses,item,B(vii),2025,46546.4,INR million
+12,Income Statement,Other expenses,item,B(vii),2026,53414.4,INR million
+13,Income Statement,Total expenses,subtotal,B,2025,161079.0,INR million
+13,Income Statement,Total expenses,subtotal,B,2026,187060.8,INR million
+14,Income Statement,"Profit before share of associate, exceptional items and tax",subtotal,C,2025,41566.5,INR million
+14,Income Statement,"Profit before share of associate, exceptional items and tax",subtotal,C,2026,44888.7,INR million
+15,Income Statement,"Share of (profit)/loss of associate (equity method, net of tax)",item,D,2025,239.5,INR million
+15,Income Statement,"Share of (profit)/loss of associate (equity method, net of tax)",item,D,2026,455.2,INR million
+16,Income Statement,Profit before exceptional items and tax,subtotal,E,2025,41327.0,INR million
+16,Income Statement,Profit before exceptional items and tax,subtotal,E,2026,44433.5,INR million
+17,Income Statement,Exceptional items [charge/(credit)],item,F,2025,-1834.2,INR million
+17,Income Statement,Exceptional items [charge/(credit)],item,F,2026,-1207.8,INR million
+18,Income Statement,Profit before tax,subtotal,G,2025,43161.2,INR million
+18,Income Statement,Profit before tax,subtotal,G,2026,45641.3,INR million
+19,Income Statement,Current tax,item,H,2025,10951.8,INR million
+19,Income Statement,Current tax,item,H,2026,10312.8,INR million
+20,Income Statement,Deferred tax,item,H,2025,133.5,INR million
+20,Income Statement,Deferred tax,item,H,2026,337.7,INR million
+21,Income Statement,Profit for the year,subtotal,I,2025,32075.9,INR million
+21,Income Statement,Profit for the year,subtotal,I,2026,34990.8,INR million
+22,Income Statement,Re-measurement gains/(losses) of defined benefit plans,item,J(a)(i),2025,-1076.7,INR million
+22,Income Statement,Re-measurement gains/(losses) of defined benefit plans,item,J(a)(i),2026,-482.1,INR million
+23,Income Statement,Income taxes on items not reclassified to profit or loss,item,J(a)(ii),2025,271.0,INR million
+23,Income Statement,Income taxes on items not reclassified to profit or loss,item,J(a)(ii),2026,121.3,INR million
+24,Income Statement,"Share of OCI of associate (equity method, net of tax)",item,J(a),2025,-0.3,INR million
+24,Income Statement,"Share of OCI of associate (equity method, net of tax)",item,J(a),2026,1.9,INR million
+25,Income Statement,Sub-total: items not reclassified to profit or loss,subtotal,J(a),2025,-806.0,INR million
+25,Income Statement,Sub-total: items not reclassified to profit or loss,subtotal,J(a),2026,-358.9,INR million
+26,Income Statement,Net movement on effective portion of cash flow hedges,item,J(b)(i),2025,12.4,INR million
+26,Income Statement,Net movement on effective portion of cash flow hedges,item,J(b)(i),2026,-32.6,INR million
+27,Income Statement,Income taxes on items reclassified to profit or loss,item,J(b)(ii),2025,-3.1,INR million
+27,Income Statement,Income taxes on items reclassified to profit or loss,item,J(b)(ii),2026,8.2,INR million
+28,Income Statement,Sub-total: items reclassified to profit or loss,subtotal,J(b),2025,9.3,INR million
+28,Income Statement,Sub-total: items reclassified to profit or loss,subtotal,J(b),2026,-24.4,INR million
+29,Income Statement,"Other comprehensive income, net of tax",subtotal,J,2025,-796.7,INR million
+29,Income Statement,"Other comprehensive income, net of tax",subtotal,J,2026,-383.3,INR million
+30,Income Statement,Total comprehensive income,subtotal,K,2025,31279.2,INR million
+30,Income Statement,Total comprehensive income,subtotal,K,2026,34607.5,INR million
+31,Income Statement,EBITDA,memo,,2025,47695.8,INR million
+31,Income Statement,EBITDA,memo,,2026,53060.6,INR million
+32,Income Statement,Basic and diluted EPS (face value Rs 1),memo,,2025,16.63,INR per share
+32,Income Statement,Basic and diluted EPS (face value Rs 1),memo,,2026,18.15,INR per share
